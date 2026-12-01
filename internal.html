@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{color:pink; text-align:center;}
+        p{background-color: beige;color:blueviolet}
+        
+            p::after{
+                content:"iwt";
+            }
+            p{
+                font-size: 4em;
+            }
+            #id2{
+                font-size: 4em;
+                height:200px;
+                width:200px;
+                background-color: aquamarine;
+                border-radius: 50%;
+            }
+        
+    </style>
+</head>
+<body>
+    <h1> HEADING 1</h1>
+    <p>this is a para</p>
+    <p>hi cutuuuuuu</p>
+    <!-- em: relative to parent element, rem: relative to root element, vh: viewport height, vw: viewport width, % -->
+     <!-- these above are relative units-->
+    <div id="id1">
+        box with id1
+        <p> para 1
+            <div id="id2">div with id2</div>
+        </p>
+    </div>
+    
+</body>
+</html>

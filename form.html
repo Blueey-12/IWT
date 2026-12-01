@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" type="image" href="/Users/arshiagoyal/Downloads/IMG_4110.HEIC ">
+</head>
+<body>
+    <form>
+        First Name
+        <input type="text">
+        <br>
+        Last Name
+        <input type="text">
+        
+
+    </form>
+    <form action="" method="get">
+        <label for="fname">first name:</label>
+        <input type="text" id="fname" name="box1" maxlength="10" value="sharma" readonly>
+        <!-- you can write 'required' in the above tag to make it mandatory to fill-->
+         <!-- readonly makes sure one can not edit the already written text-->
+        <br>
+        <label>EMAIL:</label>
+        <input type="email" required>
+        <br>
+        <label for="lname">last name:</label>
+        <input type="text" id="lname" name="box2">
+        <br>
+        <label for="password">password</label>
+        <input type="password" id="password" name="box3">
+        <br>
+        <label for="agree">yes</label>
+        <input type="checkbox" id="agree" name="box4">
+        <br>
+        <input type="button" value="ok">
+        <br>description
+        <textarea rows="5" cols="50" name="description">enter description here</textarea>
+        <br>
+        <input type="checkbox" name="C++" value="on">C++
+        <br>
+        <input type="radio">Java
+        <input type="radio">C++
+        <input type="radio">C
+        <br>
+        <select name="dropdown">
+            <option>C++</option>
+            <option>java</option>
+            <option selected>IWT</option>
+
+        </select>
+        <select>
+            <option>no</option>
+            <option>yes</option>
+            <option>still no</option>
+        </select>
+        <input type="file" name="file upload">
+        <input type="reset" name="reset" value="reset"/>
+        <input type="image" name="imagebutton" src="flower.jpeg" width="50%">
+        <br>
+        <input type="date">
+        <input type="time">
+        <br>
+        <input type="range" value="90">
+        <input type="submit">
+    </form>
+    <br><br><br>
+    <form action="" method="GET">
+        <fieldset>
+            <legend>PERSONAL INFORMATION</legend>
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname">
+        <br>
+        <label for="lname">Last Name:</label>
+        <input type="text" id="lname">
+        <br>
+        <label>Birthday:
+
+        </label>
+        <input type="date">
+        <br>
+        <input type="submit">
+        <input type="hidden" name="hidden" value="hidden">
+        </fieldset>
+        
+    </form><br>
+    <form>
+        <fieldset>
+            APPLICATION FORM<br><br>
+        <label for="fname" value="name" readonly>First Name</label>
+        <input type="text" id="fname">
+        <br>
+        <label for="lname">Last Name</label>
+        <input type="text" id="lname"><br>
+        <label for="pass">Password</label>
+        <input type="password" id="pass"><br><br>
+        <label for="des">Comments</label>
+        <textarea rows="6" cols="25">enter comments</textarea><br><br>
+        <label>Languages</label> 
+        <input type="checkbox">Hindi
+        <input type="checkbox">English
+        <input type="checkbox">Punjabi
+        <!-- to make sure a checkbox is checked by default add 'checked' to input tag-->
+        <br><br>
+        <label>Gender</label>
+        <input type="radio">Male
+        <input type="radio">Female
+        <br><br>
+        <label>select fruit</label>
+        <select name="dropdown">
+            <option>apple</option>
+            <option>orange</option>
+            <option>cherry</option>
+        </select>
+        <br><br>
+        <label>Select Resume</label>
+
+        <input type="file" name="choose file">
+        <br><br>
+        <input type="button" value="REGISTER">
+        <input type="reset">
+        <input type="button" value="ok">
+        <br><br>
+        <input type="submit">
+
+
+
+
+
+
+        </fieldset>
+
+
+
+    </form>
+</body>
+</html>

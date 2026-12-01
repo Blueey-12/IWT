@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height:100px;
+            width:100px;
+            background-color: yellowgreen;
+            border: 2px solid pink;
+            margin-top: 100px;
+            margin-left: 100px;
+            /* transform:rotate3d(1,0,0,180deg);  */
+            /* here 1,0,0 is points on a graph */
+            /* tranform:rotate,rotaeX,rotateY,rotateZ */
+            /* transform:scale(0.5,0.5) */
+            /* 1st value is for width and 2nd for height */
+            /* transform:scaleX(2); */
+            /* transform: skewX(600deg); */
+        }
+        .parent{
+            height:100px;
+            width: 100px;
+            background-color: grey;
+            border:2px solid pink;
+            perspective: 0cap;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        box1
+    </div>
+</body>
+</html>

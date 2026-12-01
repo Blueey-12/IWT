@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2" bgcolor="pink"
+    width="20" height="40" bordercolor="blue" cellspacing="5" cellpadding="4">
+        <caption>student data</caption>
+        <!--doesnt matter where u put always at top of the table-->
+        <!--all these attributes can also be used for singular rows-->
+        <tr>
+            <th rowspan="2">name</th>
+            <th colspan="2">marks</th>
+            <!--td stands for table data and th stands for table header-->
+        </tr>
+        <tr>
+            <th>WT</th>
+            <th>ES</th>
+        </tr>
+        <tr>
+            <td>student1</td>
+            <td>95</td>
+            <td>75</td>
+        
+        </tr>
+        <tr>
+            <td>student2</td>
+            <td>75</td>
+            <td>55</td>
+        </tr>
+
+    </table>
+    <table border="3">
+        <thead>
+            <tr>
+                <th>day</th>
+                <th>venue</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>mon</td>
+                <td>TG</td>
+            </tr>
+            <tr>
+                <td>tue</td>
+                <td>PG</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>wed</td>
+                <td>tesla</td>
+            </tr>
+        </tfoot>
+        <!-- thead tfoot tbody are just semantics-->
+
+    </table>
+    <ul>
+        <li>Fruits</li>
+        <ol type="1">
+            <li>Apples</li>
+            <li>Oranges</li>
+        </ol>
+        <li>Vegetables</li>
+        <ul type="circle">
+            <li>Broccoli</li>
+            <li>Peas</li>
+        </ul>
+    </ul>
+</body>
+</html>
